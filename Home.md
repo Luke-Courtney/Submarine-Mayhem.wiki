@@ -1,1 +1,1 @@
-Welcome to the Submarine-Mayhem wiki!
+Wiki page for Submarine Mayhem project
